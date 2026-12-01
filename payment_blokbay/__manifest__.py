@@ -1,10 +1,10 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0).
 {
-    'name': "Crypto Payments (USDT, USDC, ETH, BTC, SOL) - Blokbay",
-    'version': '18.0.1.3.0',
+    'name': "Crypto Payment Gateway",
+    'version': '18.0.1.3.1',
     'category': 'Accounting/Payment Providers',
     'sequence': 350,
-    'summary': "Accept crypto payments in Odoo eCommerce and on customer invoices: USDT, USDC, ETH, BTC and SOL, paid straight to your own wallet. 1% per payment.",
+    'summary': "Blokbay crypto payment gateway: accept USDT, USDC, Bitcoin, ETH and SOL in Odoo eCommerce and on customer invoices. Funds go straight to your wallet. 1% fee.",
     'description': " ",  # Non-empty string to avoid loading the README file; the Apps Store page is static/description/index.html.
     'author': "Blokbay",
     'website': "https://blokbay.com",
