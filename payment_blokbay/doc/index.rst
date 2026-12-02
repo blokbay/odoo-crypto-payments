@@ -8,6 +8,12 @@ Blokbay keeps 1% of the amount paid, with no fixed costs.
 Setup
 =====
 
+In Odoo, open *Website > Configuration > Payment Providers > Blokbay* (or *Invoicing > Configuration > Payment Providers*) and
+click *Connect with Blokbay*: sign in to Blokbay (or create your account), confirm your wallet and come back; the keys and the
+webhook are set up for you. You can also start with just a wallet address and an email. Then set the state to *Enabled*.
+
+To set the keys by hand instead (advanced settings):
+
 1. Open a free account at https://blokbay.com and add your wallet.
 2. In Blokbay, open *Payments from your site* and copy the public key, the secret key and the webhook signing secret.
 3. In Odoo, open *Website > Configuration > Payment Providers > Blokbay* (or *Invoicing > Configuration > Payment Providers*),
@@ -49,6 +55,9 @@ Notes
 Changelog
 =========
 
+* 1.4.0: *Connect with Blokbay* in one click, wallet-only start with an email, status panel (keys, wallet, payment
+  notifications, last payment), only the coins the account can receive in the name of the payment method, help for who has
+  no wallet. Saved keys keep working.
 * 1.3.0: *Pay with Blokbay* on customer invoices (stablecoin invoice, link in the PDF and in the email, payment registered by
   the webhook). The eCommerce payment method is unchanged.
 * 1.2.0: updated texts (USDT, USDC, ETH, BTC and SOL; payment from a wallet or an exchange). No change to how the module works.

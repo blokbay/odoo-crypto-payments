@@ -1,132 +1,128 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* payment_blokbay
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 04:50+0000\n"
-"PO-Revision-Date: 2026-11-22 04:50+0000\n"
+"POT-Creation-Date: 2026-12-02 06:03+0000\n"
+"PO-Revision-Date: 2026-12-02 06:03+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
-"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: it\n"
+"Plural-Forms: \n"
 
 #. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_provider.py:0
-msgid "Could not establish the connection to the API."
-msgstr "Impossibile stabilire la connessione con l'API."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_provider.py:0
-msgid "Invalid payment id."
-msgstr "Id del pagamento non valido."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_provider.py:0
-msgid "The Blokbay API URL must start with https://"
-msgstr "L'URL dell'API Blokbay deve iniziare con https://"
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_provider.py:0
-msgid ""
-"The communication with the API failed. Blokbay gave us the following "
-"information: %s"
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "0x..."
 msgstr ""
-"La comunicazione con l'API non è riuscita. Blokbay ha dato queste "
-"informazioni: %s"
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "<strong>Advanced settings: API keys (for developers)</strong>"
+msgstr "<strong>Impostazioni avanzate: chiavi API (per sviluppatori)</strong>"
+
+#. module: payment_blokbay
+#: model:ir.model,name:payment_blokbay.model_account_move_send
+msgid "Account Move Send"
+msgstr "Movimento contabile inviato"
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "Activate"
+msgstr "Attiva"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid ""
+"Add an email address to the customer: Blokbay needs it for the payment link."
+msgstr ""
 
 #. module: payment_blokbay
 #. odoo-python
 #: code:addons/payment_blokbay/models/payment_provider.py:0
-msgid "Validation is not supported."
-msgstr "La convalida non è supportata."
+msgid "Add your wallet"
+msgstr "Aggiungi il tuo wallet"
 
 #. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "No transaction found matching reference %s."
-msgstr "Nessuna transazione trovata con il riferimento %s."
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_transaction__blokbay_tx_hash
+msgid "Blockchain Transaction"
+msgstr "Transazione sulla blockchain"
 
 #. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "Payments in %s are not supported."
-msgstr "I pagamenti in %s non sono supportati."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "Order %s"
-msgstr "Ordine %s"
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "Received data with missing reference."
-msgstr "Ricevuti dati senza riferimento."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "The amount paid does not match the transaction amount."
-msgstr "L'importo pagato non corrisponde all'importo della transazione."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "The crypto payment expired."
-msgstr "Il pagamento in crypto è scaduto."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "The customer left the crypto payment page."
-msgstr "Il cliente ha lasciato la pagina di pagamento in crypto."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "The minimum amount is 1.00 USD."
-msgstr "L'importo minimo è 1,00 USD."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "The payment does not match the transaction."
-msgstr "Il pagamento non corrisponde alla transazione."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "The transaction has no Blokbay payment."
-msgstr "La transazione non ha un pagamento Blokbay."
-
-#. module: payment_blokbay
-#. odoo-python
-#: code:addons/payment_blokbay/models/payment_transaction.py:0
-msgid "Unknown payment status: %s"
-msgstr "Stato del pagamento sconosciuto: %s"
-
-#. module: payment_blokbay
-#: model:ir.model,name:payment_blokbay.model_payment_provider
-msgid "Payment Provider"
-msgstr "Fornitore di pagamento"
-
-#. module: payment_blokbay
-#: model:ir.model,name:payment_blokbay.model_payment_transaction
-msgid "Payment Transaction"
-msgstr "Transazione di pagamento"
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__payment_provider__code__blokbay
+#: model:payment.provider,name:payment_blokbay.payment_provider_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.view_move_form_blokbay
+msgid "Blokbay"
+msgstr ""
 
 #. module: payment_blokbay
 #: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_api_url
 msgid "Blokbay API URL"
 msgstr "URL dell'API Blokbay"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_bank_statement_line__blokbay_attempt
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_move__blokbay_attempt
+msgid "Blokbay Attempt"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_coins
+msgid "Blokbay Coins"
+msgstr "Monete Blokbay"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_connect_html
+msgid "Blokbay Connect Html"
+msgstr "Collegamento Blokbay (HTML)"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_connect_on
+msgid "Blokbay Connect On"
+msgstr "Collegamento Blokbay attivo"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_connect_result
+msgid "Blokbay Connect Result"
+msgstr "Esito del collegamento Blokbay"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_connect_state
+msgid "Blokbay Connect State"
+msgstr "Stato della richiesta di collegamento Blokbay"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_currency_warning
+msgid "Blokbay Currency Notice"
+msgstr "Avviso valuta Blokbay"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_express_on
+msgid "Blokbay Express On"
+msgstr "Solo wallet attivo"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_bank_statement_line__blokbay_invoice_id
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_move__blokbay_invoice_id
+msgid "Blokbay Invoice"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_method_name_auto
+msgid "Blokbay Method Name Auto"
+msgstr "Nome automatico del metodo Blokbay"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_bank_statement_line__blokbay_payment_url
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_move__blokbay_payment_url
+msgid "Blokbay Payment Link"
+msgstr ""
 
 #. module: payment_blokbay
 #: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_public_key
@@ -139,15 +135,85 @@ msgid "Blokbay Secret Key"
 msgstr "Chiave segreta Blokbay"
 
 #. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_bank_statement_line__blokbay_invoice_status
+#: model:ir.model.fields,field_description:payment_blokbay.field_account_move__blokbay_invoice_status
+msgid "Blokbay Status"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_webhook_seen
+msgid "Blokbay Webhook Seen"
+msgstr "Ultimo evento Blokbay ricevuto"
+
+#. module: payment_blokbay
 #: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_webhook_secret
 msgid "Blokbay Webhook Signing Secret"
 msgstr "Segreto di firma del webhook Blokbay"
 
 #. module: payment_blokbay
-#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_webhook_url
-#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
-msgid "Webhook URL"
-msgstr "URL del webhook"
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Blokbay accepts prices in %(accepted)s. The currency of this company is "
+"%(currency)s: the crypto payment method stays hidden for payments in that "
+"currency."
+msgstr ""
+"Blokbay accetta prezzi in %(accepted)s. La valuta di questa azienda è "
+"%(currency)s: il metodo di pagamento in crypto resta nascosto per i "
+"pagamenti in quella valuta."
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_connected_email
+msgid "Blokbay account"
+msgstr "Account Blokbay"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Blokbay account: %s"
+msgstr "Account Blokbay: %s"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Blokbay could not be reached right now, so the status cannot be shown. "
+"Reload this page in a minute."
+msgstr "In questo momento Blokbay non è raggiungibile, quindi lo stato non si può mostrare. Ricarica la pagina tra un minuto."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Blokbay could not complete the connection. Try again in a minute, or paste "
+"your API keys in the advanced settings."
+msgstr "Blokbay non è riuscito a completare il collegamento. Riprova tra un minuto, oppure incolla le chiavi API nelle impostazioni avanzate."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Blokbay does not accept the saved secret key (it was replaced or mistyped): "
+"payments cannot be created."
+msgstr "Blokbay non accetta la chiave segreta salvata (è stata sostituita o è scritta male): i pagamenti non si possono creare."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid "Blokbay invoices accept %(accepted)s, not %(currency)s."
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid ""
+"Blokbay payment link created: %(url)s (invoice %(number)s, USDC or USDT)."
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__account_move__blokbay_invoice_status__void
+msgid "Cancelled"
+msgstr ""
 
 #. module: payment_blokbay
 #: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__code
@@ -160,55 +226,26 @@ msgid "Coin"
 msgstr "Moneta"
 
 #. module: payment_blokbay
-#: model:ir.model.fields,field_description:payment_blokbay.field_payment_transaction__blokbay_network
-msgid "Network"
-msgstr "Rete"
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "Connect again"
+msgstr "Collega di nuovo"
 
 #. module: payment_blokbay
-#: model:ir.model.fields,field_description:payment_blokbay.field_payment_transaction__blokbay_tx_hash
-msgid "Blockchain Transaction"
-msgstr "Transazione sulla blockchain"
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "Connect with Blokbay"
+msgstr "Collega con Blokbay"
 
 #. module: payment_blokbay
-#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_api_url
-msgid "Leave the default value. Change it only for a local test server."
-msgstr ""
-"Lascia il valore predefinito. Cambialo solo per un server di prova locale."
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Connect with Blokbay in one click"
+msgstr "Collega con Blokbay in un clic"
 
 #. module: payment_blokbay
-#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_public_key
-msgid ""
-"pk_live_... from Blokbay > Payments from your site. Webhooks of other "
-"accounts are refused."
-msgstr ""
-"pk_live_... da Blokbay > Pagamenti dal tuo sito. I webhook di altri account "
-"vengono rifiutati."
-
-#. module: payment_blokbay
-#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_secret_key
-msgid "sk_live_... shown once in your Blokbay dashboard."
-msgstr "sk_live_... mostrata una sola volta nel pannello Blokbay."
-
-#. module: payment_blokbay
-#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_webhook_secret
-msgid "whsec_... from Blokbay > Payments from your site > Webhook."
-msgstr "whsec_... da Blokbay > Pagamenti dal tuo sito > Webhook."
-
-#. module: payment_blokbay
-#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__code
-msgid "The technical code of this payment provider."
-msgstr "Il codice tecnico di questo fornitore di pagamento."
-
-#. module: payment_blokbay
-#: model:ir.model.fields.selection,name:payment_blokbay.selection__payment_provider__code__blokbay
-#: model:payment.provider,name:payment_blokbay.payment_provider_blokbay
-msgid "Blokbay"
-msgstr "Blokbay"
-
-#. module: payment_blokbay
-#: model:payment.method,name:payment_blokbay.payment_method_blokbay_crypto
-msgid "Crypto (USDT, USDC, ETH, BTC, SOL)"
-msgstr "Crypto (USDT, USDC, ETH, BTC, SOL)"
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Connected: the API keys are valid."
+msgstr "Collegato: le chiavi API sono valide."
 
 #. module: payment_blokbay
 #: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
@@ -224,9 +261,253 @@ msgstr ""
 "                    Blokbay trattiene l'1% dell'importo pagato, senza costi fissi."
 
 #. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Could not establish the connection to the API."
+msgstr "Impossibile stabilire la connessione con l'API."
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.view_move_form_blokbay
+msgid ""
+"Create a payment link in USDC or USDT for this invoice. The invoice is "
+"marked paid when the client pays."
+msgstr ""
+
+#. module: payment_blokbay
+#: model:payment.method,name:payment_blokbay.payment_method_blokbay_crypto
+msgid "Crypto (USDT, USDC, ETH, BTC, SOL)"
+msgstr "Crypto (BTC, USDC, USDT, ETH)"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Crypto payments are active and go straight to your wallet. We created your "
+"Blokbay account: check your inbox to open your dashboard."
+msgstr "I pagamenti in crypto sono attivi e arrivano dritti al tuo wallet. Abbiamo creato il tuo account Blokbay: controlla la posta per aprire il tuo pannello."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Do not use the deposit address of an exchange: use a wallet whose keys you "
+"hold."
+msgstr "Non usare l'indirizzo di deposito di un exchange: usa un wallet di cui hai tu le chiavi."
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_express_email
+msgid "Email"
+msgstr "Email"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid ""
+"Enable the Blokbay payment provider of this company first (Accounting > "
+"Configuration > Payment Providers)."
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Enter a valid email address."
+msgstr "Inserisci un indirizzo email valido."
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid ""
+"Enter the wallet address where you want to be paid and your email. Payments "
+"work right away and go straight to that wallet; we create your Blokbay "
+"account and email you the link to your dashboard."
+msgstr "Scrivi l'indirizzo del wallet dove vuoi essere pagato e la tua email. I pagamenti funzionano subito e arrivano dritti a quel wallet; creiamo il tuo account Blokbay e ti mandiamo per email il link al tuo pannello."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Invalid payment id."
+msgstr "Id del pagamento non valido."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid "Item"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model,name:payment_blokbay.model_account_move
+msgid "Journal Entry"
+msgstr "Registrazione contabile"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Last payment received: %(amount)s %(currency)s on %(date)s."
+msgstr "Ultimo pagamento ricevuto: %(amount)s %(currency)s il %(date)s."
+
+#. module: payment_blokbay
+#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_api_url
+msgid "Leave the default value. Change it only for a local test server."
+msgstr ""
+"Lascia il valore predefinito. Cambialo solo per un server di prova locale."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Make a 1 USD test payment"
+msgstr "Fai un pagamento di prova da 1 USD"
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_transaction__blokbay_network
+msgid "Network"
+msgstr "Rete"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"No payment notification has reached this site yet. Send a test event from "
+"your Blokbay dashboard and reload this page."
+msgstr "Nessun avviso di pagamento è ancora arrivato a questo sito. Manda un evento di prova dal pannello Blokbay e ricarica la pagina."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"No payment received yet. Make a real test payment of 1 USD and watch it "
+"arrive in your wallet."
+msgstr "Ancora nessun pagamento ricevuto. Fai un pagamento di prova vero da 1 USD e guardalo arrivare nel tuo wallet."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "No transaction found matching reference %s."
+msgstr "Nessuna transazione trovata con il riferimento %s."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"No wallet address yet: customers cannot pay until you add the address where "
+"you want to be paid."
+msgstr "Manca l'indirizzo del wallet: i clienti non possono pagare finché non aggiungi l'indirizzo dove vuoi essere pagato."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "Non hai un wallet? Crealo in 2 minuti."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"One-click activation needs a public https address for this site. Paste your "
+"API keys in the advanced settings instead."
+msgstr "L'attivazione in un clic richiede un indirizzo https pubblico per questo sito. Incolla invece le chiavi API nelle impostazioni avanzate."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid ""
+"Only posted customer invoices that are not paid yet can be paid with "
+"Blokbay."
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid ""
+"Only the public address: Blokbay never asks for private keys or recovery "
+"phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "Solo l'indirizzo pubblico: Blokbay non chiede mai chiavi private né frasi di recupero. Hai già un account Blokbay? Usa \"Collega con Blokbay\"."
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "Or start with just a wallet"
+msgstr "Oppure parti con il solo wallet"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "Order %s"
+msgstr "Ordine %s"
+
+#. module: payment_blokbay
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__account_move__blokbay_invoice_status__paid
+msgid "Paid"
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid ""
+"Paid with Blokbay: %(amount)s %(currency)s in %(coin)s on %(network)s, "
+"transaction %(tx)s."
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.report_invoice_document_blokbay
+msgid "Pay in USDC or USDT:"
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.view_move_form_blokbay
+msgid "Pay with Blokbay"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model,name:payment_blokbay.model_payment_provider
+msgid "Payment Provider"
+msgstr "Fornitore di pagamento"
+
+#. module: payment_blokbay
+#: model:ir.model,name:payment_blokbay.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "Transazione di pagamento"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Payment notifications are not set up: Blokbay does not know the address of "
+"this site, so payments are confirmed only when the customer comes back."
+msgstr "Gli avvisi di pagamento non sono impostati: Blokbay non conosce l'indirizzo di questo sito, quindi i pagamenti risultano confermati solo quando il cliente torna sul sito."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Gli avvisi di pagamento vanno a un altro sito (%s), non a questo."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Payment notifications work: last event received on %s."
+msgstr "Gli avvisi di pagamento funzionano: ultimo evento ricevuto il %s."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "Payments in %s are not supported."
+msgstr "I pagamenti in %s non sono supportati."
+
+#. module: payment_blokbay
 #: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
 msgid "Public Key"
 msgstr "Chiave pubblica"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "Received data with missing reference."
+msgstr "Ricevuti dati senza riferimento."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid "Register the payment by hand: no bank journal found for Blokbay."
+msgstr ""
 
 #. module: payment_blokbay
 #: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
@@ -234,24 +515,205 @@ msgid "Secret Key"
 msgstr "Chiave segreta"
 
 #. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Send a test event"
+msgstr "Manda un evento di prova"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Sign in to Blokbay (or create your account), confirm the wallet where you "
+"want to be paid and come back here: the keys and the payment notifications "
+"are set up for you. Nothing to copy."
+msgstr "Accedi a Blokbay (o crea il tuo account), conferma il wallet dove vuoi essere pagato e torni qui: chiavi e avvisi di pagamento si impostano da soli. Niente da copiare."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Status"
+msgstr "Stato"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid "Taxes"
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "The Blokbay API URL must start with https://"
+msgstr "L'URL dell'API Blokbay deve iniziare con https://"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid "The Blokbay payment link was cancelled."
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "The amount paid does not match the transaction amount."
+msgstr "L'importo pagato non corrisponde all'importo della transazione."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"The communication with the API failed. Blokbay gave us the following "
+"information: %s"
+msgstr ""
+"La comunicazione con l'API non è riuscita. Blokbay ha dato queste "
+"informazioni: %s"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"The connection could not be verified (it expired or was started in another "
+"browser). Click the button again."
+msgstr "Non è stato possibile verificare il collegamento (è scaduto o è partito da un altro browser). Premi di nuovo il pulsante."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "Il collegamento è stato annullato. Non è cambiato nulla."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "The crypto payment expired."
+msgstr "Il pagamento in crypto è scaduto."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "The customer left the crypto payment page."
+msgstr "Il cliente ha lasciato la pagina di pagamento in crypto."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid "The invoice has no amount to pay."
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "The minimum amount is 1.00 USD."
+msgstr "L'importo minimo è 1,00 USD."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "The payment does not match the transaction."
+msgstr "Il pagamento non corrisponde alla transazione."
+
+#. module: payment_blokbay
+#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr "Il codice tecnico di questo fornitore di pagamento."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "The transaction has no Blokbay payment."
+msgstr "La transazione non ha un pagamento Blokbay."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"The wallet address is not valid: paste an EVM address (0x followed by 40 "
+"characters)."
+msgstr "L'indirizzo del wallet non è valido: incolla un indirizzo EVM (0x seguito da 40 caratteri)."
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid ""
+"These fields are filled in automatically when you connect. Paste keys by "
+"hand only if you manage them yourself."
+msgstr "Questi campi si compilano da soli quando colleghi il sito. Incolla le chiavi a mano solo se le gestisci tu."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"This email already has a Blokbay account. Use \"Connect with Blokbay\" to "
+"connect this site to it."
+msgstr "Questa email ha già un account Blokbay. Usa \"Collega con Blokbay\" per collegare questo sito a quell'account."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid ""
+"Too many activations from here right now. Use \"Connect with Blokbay\" "
+"instead, or try again later."
+msgstr "Troppe attivazioni da qui in questo momento. Usa \"Collega con Blokbay\", oppure riprova più tardi."
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/account_move.py:0
+msgid "Unexpected answer from the API."
+msgstr ""
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_transaction.py:0
+msgid "Unknown payment status: %s"
+msgstr "Stato del pagamento sconosciuto: %s"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Validation is not supported."
+msgstr "La convalida non è supportata."
+
+#. module: payment_blokbay
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__account_move__blokbay_invoice_status__open
+msgid "Waiting for payment"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_express_wallet
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "Indirizzo del wallet (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#. module: payment_blokbay
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Wallet impostato: i tuoi clienti possono pagare con %s."
+
+#. module: payment_blokbay
 #: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
 msgid "Webhook Signing Secret"
 msgstr "Segreto di firma del webhook"
 
 #. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_webhook_url
 #: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
-msgid "pk_live_..."
-msgstr "pk_live_..."
+msgid "Webhook URL"
+msgstr "URL del webhook"
 
 #. module: payment_blokbay
-#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
-msgid "sk_live_..."
-msgstr "sk_live_..."
+#. odoo-python
+#: code:addons/payment_blokbay/models/payment_provider.py:0
+msgid "Which wallet to choose"
+msgstr "Quale wallet scegliere"
 
 #. module: payment_blokbay
-#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
-msgid "whsec_..."
-msgstr "whsec_..."
+#: model_terms:payment.provider,pending_msg:payment_blokbay.payment_provider_blokbay
+msgid ""
+"Your crypto payment is being confirmed on the blockchain. Your order will be"
+" confirmed automatically."
+msgstr ""
+"Il tuo pagamento in crypto è in conferma sulla blockchain. L'ordine sarà "
+"confermato automaticamente."
 
 #. module: payment_blokbay
 #: model_terms:payment.provider,auth_msg:payment_blokbay.payment_provider_blokbay
@@ -269,25 +731,43 @@ msgid "Your payment has been successfully processed."
 msgstr "Il pagamento è stato elaborato correttamente."
 
 #. module: payment_blokbay
-#: model_terms:payment.provider,pending_msg:payment_blokbay.payment_provider_blokbay
-msgid ""
-"Your crypto payment is being confirmed on the blockchain. Your order will be"
-" confirmed automatically."
-msgstr ""
-"Il tuo pagamento in crypto è in conferma sulla blockchain. L'ordine sarà "
-"confermato automaticamente."
-
-#. module: payment_blokbay
 #. odoo-python
 #: code:addons/payment_blokbay/models/payment_provider.py:0
 msgid ""
-"Blokbay accepts prices in %(accepted)s. The currency of this company is %(currency)s: the crypto payment "
-"method stays hidden for payments in that currency."
-msgstr ""
-"Blokbay accetta prezzi in %(accepted)s. La valuta di questa azienda è %(currency)s: il metodo di pagamento "
-"in crypto resta nascosto per i pagamenti in quella valuta."
+"Your site is connected to Blokbay: the keys and the payment notifications "
+"are set up."
+msgstr "Il tuo sito è collegato a Blokbay: chiavi e avvisi di pagamento sono impostati."
 
 #. module: payment_blokbay
-#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_currency_warning
-msgid "Blokbay Currency Notice"
-msgstr "Avviso valuta Blokbay"
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "pk_live_..."
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_public_key
+msgid ""
+"pk_live_... from Blokbay > Payments from your site. Webhooks of other "
+"accounts are refused."
+msgstr ""
+"pk_live_... da Blokbay > Pagamenti dal tuo sito. I webhook di altri account "
+"vengono rifiutati."
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "sk_live_..."
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_secret_key
+msgid "sk_live_... shown once in your Blokbay dashboard."
+msgstr "sk_live_... mostrata una sola volta nel pannello Blokbay."
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form
+msgid "whsec_..."
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_webhook_secret
+msgid "whsec_... from Blokbay > Payments from your site > Webhook."
+msgstr "whsec_... da Blokbay > Pagamenti dal tuo sito > Webhook."
