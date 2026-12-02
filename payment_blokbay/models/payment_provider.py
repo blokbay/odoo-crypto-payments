@@ -75,7 +75,8 @@ class PaymentProvider(models.Model):
         if is_validation:
             unfiltered = providers
             providers = providers.filtered(lambda p: p.code != 'blokbay')
-            payment_utils.add_to_report(report, unfiltered - providers, available=False, reason=_("Validation is not supported."))
+            if hasattr(payment_utils, 'add_to_report'):  # Odoo 18+ only; on Odoo 17 the call raised and broke /my
+                payment_utils.add_to_report(report, unfiltered - providers, available=False, reason=_("Validation is not supported."))
         return providers
 
     def _get_supported_currencies(self):
