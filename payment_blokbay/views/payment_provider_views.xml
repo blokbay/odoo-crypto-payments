@@ -6,14 +6,42 @@
         <field name="model">payment.provider</field>
         <field name="inherit_id" ref="payment.payment_provider_form"/>
         <field name="arch" type="xml">
+            <group name="provider_credentials" position="before">
+                <div invisible="code != 'blokbay'" name="blokbay_connect" id="blokbay-connect-box" class="mb-3" groups="base.group_system">
+                    <field name="blokbay_connect_html" nolabel="1" readonly="1"/>
+                    <div invisible="not blokbay_connect_on">
+                        <button name="action_blokbay_connect" type="object" class="btn-primary" id="blokbay-connect-button"
+                                string="Connect with Blokbay" invisible="blokbay_has_key"/>
+                        <button name="action_blokbay_connect" type="object" class="btn-secondary" id="blokbay-reconnect-button"
+                                string="Connect again" invisible="not blokbay_has_key"/>
+                    </div>
+                    <div invisible="not blokbay_express_on" id="blokbay-express-form" class="mt-3">
+                        <h3>Or start with just a wallet</h3>
+                        <p>Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard.</p>
+                        <group>
+                            <field name="blokbay_express_wallet" placeholder="0x..."/>
+                            <field name="blokbay_express_email"/>
+                        </group>
+                        <button name="action_blokbay_express" type="object" class="btn-secondary" id="blokbay-express-button" string="Activate"/>
+                        <p class="text-muted mt-2">Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use "Connect with Blokbay".</p>
+                    </div>
+                </div>
+            </group>
             <group name="provider_credentials" position="inside">
+                <field name="blokbay_connect_on" invisible="1"/>
+                <field name="blokbay_express_on" invisible="1"/>
+                <field name="blokbay_has_key" invisible="1"/>
+                <div invisible="code != 'blokbay'" colspan="2" id="blokbay-advanced">
+                    <strong>Advanced settings: API keys (for developers)</strong>
+                    <p class="text-muted">These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself.</p>
+                </div>
                 <group invisible="code != 'blokbay'" name="blokbay_credentials">
                     <field name="blokbay_public_key" string="Public Key" placeholder="pk_live_..."
-                           required="code == 'blokbay' and state != 'disabled'"/>
+                           required="code == 'blokbay' and state != 'disabled' and not blokbay_connect_on"/>
                     <field name="blokbay_secret_key" string="Secret Key" placeholder="sk_live_..." password="True"
-                           required="code == 'blokbay' and state != 'disabled'"/>
+                           required="code == 'blokbay' and state != 'disabled' and not blokbay_connect_on"/>
                     <field name="blokbay_webhook_secret" string="Webhook Signing Secret" placeholder="whsec_..." password="True"
-                           required="code == 'blokbay' and state != 'disabled'"/>
+                           required="code == 'blokbay' and state != 'disabled' and not blokbay_connect_on"/>
                     <field name="blokbay_webhook_url" string="Webhook URL" readonly="1" widget="CopyClipboardChar"/>
                     <field name="blokbay_api_url" groups="base.group_no_one"/>
                 </group>
