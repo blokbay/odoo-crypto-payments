@@ -7,6 +7,16 @@ Accept crypto payments in Odoo 17 and 18: Bitcoin (BTC), Tether (USDT), USD Coin
 Non-custodial crypto payment provider for Odoo eCommerce: USDT, USDC, ETH, BTC and SOL paid straight to the merchant wallet, from a wallet or an exchange.
 Module: payment_blokbay. Docs: https://blokbay.com/docs/api
 
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid without any payment. Turn it off before you go back to real sales.
+
+Invoice links stay real payments.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
+
 ## Supported networks
 Payments settle on chain through the verified LuxSplit gateway contract `0xd4b637cC81D5B5115Cd0204A9ba6B60474F05e31` (same address on every network, source verified on Sourcify):
 
