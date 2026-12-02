@@ -1,4 +1,4 @@
-# Odoo 17 and 18 Crypto Payment Gateway: Bitcoin, USDT, USDC, ETH (Blokbay)
+# Blokbay – Decentralized Crypto Payment Gateway for Odoo (USDT, USDC)
 
 > **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
 
