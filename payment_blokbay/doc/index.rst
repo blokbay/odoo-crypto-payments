@@ -52,9 +52,19 @@ Notes
 * You stay responsible for your shop and for your obligations to your customers.
 * Support: mail@blokbay.com
 
+Optional chat button (since 1.5.0)
+==================================
+
+Off by default. In *Website > Configuration > Payment Providers > Blokbay*, tab *Blokbay Chat*, write your @nickname and turn the
+button on: your store shows a plain link that opens an end-to-end encrypted chat with you on Blokbay Chat
+(https://chat.blokbay.com/). You and your customers sign in with a crypto wallet such as MetaMask: no password, no email, no phone
+number. No script and no request from your site; never on the cart and checkout pages.
+
 Changelog
 =========
 
+* 1.5.0: optional chat button (Blokbay Chat), off by default. Payments are unchanged.
+* 1.4.1: security update: *Connect with Blokbay* and the wallet-only start can be used only by administrators (Settings group).
 * 1.4.0: *Connect with Blokbay* in one click, wallet-only start with an email, status panel (keys, wallet, payment
   notifications, last payment), only the coins the account can receive in the name of the payment method, help for who has
   no wallet. Saved keys keep working.

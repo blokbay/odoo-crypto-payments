@@ -756,3 +756,78 @@ msgstr ""
 #: model:ir.model.fields,help:payment_blokbay.field_payment_provider__blokbay_webhook_secret
 msgid "whsec_... from Blokbay > Payments from your site > Webhook."
 msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_chat_enabled
+msgid "Show the chat button on my site"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_chat_nickname
+msgid "Your nickname"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_chat_label
+msgid "Button text"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields,field_description:payment_blokbay.field_payment_provider__blokbay_chat_position
+msgid "Position"
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form_chat
+msgid "Color"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__payment_provider__blokbay_chat_position__right
+msgid "Bottom right corner"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__payment_provider__blokbay_chat_position__left
+msgid "Bottom left corner"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__payment_provider__blokbay_chat_color__dark
+msgid "Dark"
+msgstr ""
+
+#. module: payment_blokbay
+#: model:ir.model.fields.selection,name:payment_blokbay.selection__payment_provider__blokbay_chat_color__light
+msgid "Light"
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form_chat
+msgid "Blokbay Chat"
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form_chat
+msgid "The button never appears on the cart and checkout pages."
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form_chat
+msgid "Your @nickname on Blokbay Chat, or your personal link. Leave it empty to take the button off the site."
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form_chat
+msgid "A line under it tells customers that they sign in with a crypto wallet, so nobody is surprised."
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form_chat
+msgid "Message us privately"
+msgstr ""
+
+#. module: payment_blokbay
+#: model_terms:ir.ui.view,arch_db:payment_blokbay.payment_provider_form_chat
+msgid "@yourname"
+msgstr ""

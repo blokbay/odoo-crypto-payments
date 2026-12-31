@@ -1,7 +1,7 @@
 # License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0).
 {
     'name': "Crypto Payment Gateway",
-    'version': '17.0.1.4.0',
+    'version': '17.0.1.5.0',
     'category': 'Accounting/Payment Providers',
     'sequence': 350,
     'summary': "Blokbay crypto payment gateway: accept USDT, USDC, Bitcoin, ETH and SOL in Odoo eCommerce and on customer invoices. Funds go straight to your wallet. 1% fee.",
@@ -14,6 +14,7 @@
         'views/payment_blokbay_templates.xml',
         'views/payment_provider_views.xml',
         'views/payment_transaction_views.xml',
+        'views/blokbay_chat_views.xml',
         'views/account_move_views.xml',
         'views/report_invoice.xml',
         'data/payment_method_data.xml',

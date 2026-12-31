@@ -2,3 +2,4 @@
 from . import test_blokbay
 from . import test_blokbay_invoice
 from . import test_blokbay_connect
+from . import test_blokbay_chat

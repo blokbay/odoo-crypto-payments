@@ -13,7 +13,7 @@ from urllib.parse import urlencode, urlparse
 import requests
 
 from odoo import _, api, fields, models
-from odoo.exceptions import ValidationError
+from odoo.exceptions import AccessError, ValidationError
 
 from odoo.addons.payment import utils as payment_utils
 from odoo.addons.payment_blokbay import const
@@ -236,9 +236,15 @@ class PaymentProvider(models.Model):
             'blokbay_webhook_seen': False, 'blokbay_express_wallet': False,
         })
 
+    def _blokbay_check_admin(self):
+        """ Only Settings administrators can start or change the Blokbay connection (never portal or internal users). """
+        if not self.env.user.has_group('base.group_system'):
+            raise AccessError(_("Only administrators can connect Blokbay."))
+
     def action_blokbay_connect(self):
         """ "Connect with Blokbay": state and PKCE verifier kept on the provider, then the Blokbay connect page. """
         self.ensure_one()
+        self._blokbay_check_admin()
         state, verifier = secrets.token_hex(20), secrets.token_hex(32)
         site = self._blokbay_site()
         self.sudo().blokbay_connect_state = json.dumps({'state': state, 'verifier': verifier, 'time': int(time.time()), 'uid': self.env.uid})
@@ -274,6 +280,7 @@ class PaymentProvider(models.Model):
     def action_blokbay_express(self):
         """ Wallet-only start: a new Blokbay account for the email and the wallet (never an existing account). """
         self.ensure_one()
+        self._blokbay_check_admin()
         provider = self.sudo()
         wallet, email = (provider.blokbay_express_wallet or '').strip(), (provider.blokbay_express_email or '').strip()
         if not re.match(r'^0x[0-9a-fA-F]{40}$', wallet):
