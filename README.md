@@ -3,6 +3,9 @@
 Non-custodial crypto payment provider for Odoo eCommerce: USDT, USDC, ETH, BTC and SOL paid straight to the merchant wallet, from a wallet or an exchange.
 Module: payment_blokbay. Docs: https://blokbay.com/docs/api
 
+## Optional chat button (since 18.0.1.5.0)
+Off by default. In **Website > Configuration > Payment Providers > Blokbay**, tab **Blokbay Chat**, write your @nickname and turn the button on: your store shows a plain link that opens an end-to-end encrypted chat with you on [Blokbay Chat](https://chat.blokbay.com/). You and your customers sign in with a crypto wallet such as MetaMask: no password, no email, no phone number. No script and no request from your site; never on the cart and checkout pages.
+
 ## Crypto invoices in USDC and USDT (version 1.3.0)
 
 The module also adds a **Pay with Blokbay** button to posted customer invoices: it creates a stablecoin invoice with the same customer,

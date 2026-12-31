@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl-3.0). -->
+<odoo>
+    <record id="payment_provider_form_chat" model="ir.ui.view">
+        <field name="name">Blokbay Chat Settings</field>
+        <field name="model">payment.provider</field>
+        <field name="inherit_id" ref="payment.payment_provider_form"/>
+        <field name="arch" type="xml">
+            <page name="configuration" position="after">
+                <page string="Blokbay Chat" name="blokbay_chat" invisible="code != 'blokbay'" groups="base.group_system">
+                    <div id="blokbay-chat">
+                        <field name="blokbay_chat_intro" nolabel="1" readonly="1"/>
+                        <group>
+                            <field name="blokbay_chat_enabled"/>
+                            <div colspan="2" class="text-muted">The button never appears on the cart and checkout pages.</div>
+                            <field name="blokbay_chat_nickname" placeholder="@yourname"/>
+                            <div colspan="2" class="text-muted">Your @nickname on Blokbay Chat, or your personal link. Leave it empty to take the button off the site.</div>
+                            <field name="blokbay_chat_label" placeholder="Message us privately"/>
+                            <div colspan="2" class="text-muted">A line under it tells customers that they sign in with a crypto wallet, so nobody is surprised.</div>
+                            <field name="blokbay_chat_position" widget="radio" options="{'horizontal': true}"/>
+                            <field name="blokbay_chat_color" string="Color" widget="radio" options="{'horizontal': true}"/>
+                        </group>
+                        <field name="blokbay_chat_outro" nolabel="1" readonly="1"/>
+                    </div>
+                </page>
+            </page>
+        </field>
+    </record>
+
+    <!-- Every page of the website and of the portal. Nothing is added while the button is off. -->
+    <template id="frontend_layout_chat" inherit_id="web.frontend_layout" name="Blokbay Chat Button">
+        <xpath expr="//div[@id='wrapwrap']" position="after"><t t-out="request.env['payment.provider']._blokbay_chat_button()"/></xpath>
+    </template>
+</odoo>
